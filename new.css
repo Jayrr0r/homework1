@@ -50,8 +50,6 @@ tbody tr:hover {
     transform: translateY(-10px);
   }
 }
-
-/* Targets bear.png directly */
 img[src="bear.png"] {
   display: block;
   margin: 20px auto;
@@ -59,7 +57,6 @@ img[src="bear.png"] {
   animation: float 3s ease-in-out infinite;
 }
 
-/* Smooth zoom for GIF and video */
 div img, video {
   max-width: 100%;
   height: auto;

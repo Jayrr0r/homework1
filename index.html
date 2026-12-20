@@ -72,8 +72,89 @@
   <source src="oggy.mp4" type="video/webm" />
 </video>
 </div>
-<hr>
+   <hr>
+<form class="student-form">
+  <h2>🎓 Student Registration</h2>
+  <p class="form-subtitle">Join the class portal to track scores and schedules.</p>
+
+  <div class="form-grid">
+    <div class="input-group">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="e.g., Sam Munysne" required>
+    </div>
+
+    <div class="input-group">
+      <label for="age">Age</label>
+      <input type="number" id="age" name="age" min="15" max="99" placeholder="19" required>
+    </div>
+  </div>
+
+  <div class="input-group">
+    <label for="email">Student Email</label>
+    <input type="email" id="email" name="email" placeholder="student@university.edu" required>
+  </div>
+
+  <div class="form-grid">
+    <div class="input-group">
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" placeholder="••••••••" required>
+    </div>
+
+    <div class="input-group">
+      <label for="confirm_password">Confirm Password</label>
+      <input type="password" id="confirm_password" name="confirm_password" placeholder="••••••••" required>
+    </div>
+  </div>
+
+  <div class="form-grid">
+    <div class="input-group">
+      <label for="birth_date">Birth Date</label>
+      <input type="date" id="birth_date" name="birth_date">
+    </div>
+
+    <div class="input-group">
+      <label for="enroll_date">Preferred Start Date</label>
+      <input type="date" id="enroll_date" name="enroll_date" min="2015-01-01">
+    </div>
+  </div>
+
+  <div class="choice-section">
+    <p class="choice-title">Preferred Study Session</p>
+    <div class="pill-group">
+      <input type="radio" id="morning" name="time" value="morning">
+      <label for="morning">☀️ Morning</label>
+
+      <input type="radio" id="afternoon" name="time" value="afternoon">
+      <label for="afternoon">🌤️ Afternoon</label>
+
+      <input type="radio" id="evening" name="time" value="evening">
+      <label for="evening">🌙 Evening</label>
+    </div>
+  </div>
+
+  <div class="choice-section">
+    <p class="choice-title">Campus Commute (Select all that apply)</p>
+    <div class="pill-group">
+      <input type="checkbox" id="vehicle1" name="vehicle1" value="Bike">
+      <label for="vehicle1">🚲 Bike / Motorbike</label>
+
+      <input type="checkbox" id="vehicle2" name="vehicle2" value="Car">
+      <label for="vehicle2">🚗 Car</label>
+
+      <input type="checkbox" id="vehicle3" name="vehicle3" value="Boat">
+      <label for="vehicle3">🚤 Ferry / Boat</label>
+    </div>
+  </div>
+
+  <button type="submit" class="submit-btn">Complete Registration →</button>
+</form>
 
 
+
+
+
+
+
+ 
  </body>
 </html>

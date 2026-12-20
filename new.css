@@ -50,16 +50,12 @@ tbody tr:hover {
     transform: translateY(-10px);
   }
 }
-
-/* Targets bear.png directly */
 img[src="bear.png"] {
   display: block;
   margin: 20px auto;
   border-radius: 16px;
   animation: float 3s ease-in-out infinite;
 }
-
-/* Smooth zoom for GIF and video */
 div img, video {
   max-width: 100%;
   height: auto;
@@ -99,7 +95,6 @@ body {
 div {
   background-color: #ffffff;
 }
-/* Form Card Container */
 .student-form {
   background: #ffffff;
   padding: 32px;
@@ -119,8 +114,6 @@ div {
   color: #666;
   font-size: 14px;
 }
-
-/* Reset inner divs so they don't inherit global card shadows */
 .student-form div {
   background: transparent;
   padding: 0;
@@ -133,8 +126,6 @@ div {
   transform: none;
   box-shadow: none;
 }
-
-/* Two-column layout */
 .form-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -146,8 +137,6 @@ div {
     grid-template-columns: 1fr;
   }
 }
-
-/* Labels & Text Inputs */
 .input-group label {
   display: block;
   font-size: 13px;
@@ -173,8 +162,6 @@ div {
   border-color: #2e7d32;
   box-shadow: 0 0 0 4px rgba(46, 125, 50, 0.15);
 }
-
-/* Interactive Pill Selectors (Radio & Checkboxes) */
 .choice-title {
   font-size: 13px;
   font-weight: 600;
